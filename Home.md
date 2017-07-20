@@ -1,1 +1,1 @@
-Welcome to the opensm-smt wiki!
+![SMT Logo](/images/SplashSMT.png) Welcome to the opensm-smt wiki!
