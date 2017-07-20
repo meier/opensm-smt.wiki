@@ -1,8 +1,8 @@
-![SMT Logo](images/SplashSMT.png) Welcome to the opensm-smt wiki!
+![SMT Logo](images/SplashSMT.png)
+ Welcome to the opensm-smt wiki!
 
 <a href="https://github.com/meier/opensm-smt" target="_blank"><img src="https://github.com/meier/opensm-smt/wiki/images/SplashSMT.png" 
 alt="SMT Logo" width="240" height="240" border="1" /></a>
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
-" target="_blank"><img src="https://github.com/meier/opensm-smt/wiki/images/SplashSMT.png" 
-alt="SMT Logo" width="240" height="180" border="10" /></a>
+<img src="https://github.com/meier/opensm-smt/wiki/images/SplashSMT.png" 
+alt="SMT Logo" width="240" height="240" border="1" />
